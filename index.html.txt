@@ -35,10 +35,10 @@
     <header class="w-full max-w-6xl mb-8 text-center sm:text-left bg-white p-6 rounded-2xl shadow-sm border border-stone-200">
         <div class="flex flex-col sm:flex-row items-center justify-between">
             <div>
-                <h1 class="text-3xl sm:text-4xl font-bold text-stone-800 mb-2">?? Digital Clinical Escape Room Builder</h1>
+                <h1 class="text-3xl sm:text-4xl font-bold text-stone-800 mb-2">🏥 Digital Clinical Escape Room Builder</h1>
                 <p class="text-stone-500 text-lg">Interactive Guide for Nursing Educators (ADN Programs)</p>
             </div>
-            <div class="mt-4 sm:mt-0 text-4xl">??</div>
+            <div class="mt-4 sm:mt-0 text-4xl">🔐</div>
         </div>
     </header>
 
@@ -87,7 +87,7 @@
                         <p class="text-sky-800">Navigate to forms.google.com and initiate a blank form.</p>
                     </div>
                     <div class="p-4 bg-sky-50 border-l-4 border-sky-500 rounded-r-lg shadow-md transform scale-105 border-2 border-sky-300">
-                        <h4 class="font-bold text-sky-900 mb-1">2. Patient Briefing & Entry ??</h4>
+                        <h4 class="font-bold text-sky-900 mb-1">2. Patient Briefing & Entry 🎯</h4>
                         <p class="text-sky-800">Title your first section "Patient Briefing & Entry". This is where you establish the scenario. Add your SBAR text or an image of a patient chart here to give students their initial clinical context.</p>
                     </div>
                     <div class="p-4 bg-sky-50 border-l-4 border-sky-500 rounded-r-lg">
@@ -119,13 +119,13 @@
                         <div class="bg-white p-4 rounded border border-stone-200">
                             <label class="block font-medium text-stone-800 mb-2">Enter the 4-digit stabilization code found in the vitals: <span class="text-red-500">*</span></label>
                             <input type="text" id="sim-input" class="w-full border-b-2 border-stone-300 p-2 focus:outline-none focus:border-sky-500 transition-colors" placeholder="Your answer">
-                            <p id="sim-error" class="text-red-600 text-sm mt-2 hidden">?? Check the Mean Arterial Pressure again! The patient isn't stable yet.</p>
+                            <p id="sim-error" class="text-red-600 text-sm mt-2 hidden">⚠️ Check the Mean Arterial Pressure again! The patient isn't stable yet.</p>
                             <div class="mt-4 flex justify-end">
                                 <button id="sim-submit" class="bg-sky-600 hover:bg-sky-700 text-white px-4 py-2 rounded font-medium transition-colors">Next</button>
                             </div>
                         </div>
                         <div id="sim-success" class="mt-4 p-3 bg-green-100 text-green-800 rounded border border-green-300 hidden text-center font-bold">
-                            ?? Room Unlocked! Proceeding to next section...
+                            🔓 Room Unlocked! Proceeding to next section...
                         </div>
                     </div>
                 </div>
@@ -138,17 +138,17 @@
                 </p>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
                     <div class="p-6 bg-stone-50 rounded-xl border border-stone-200 hover:shadow-md transition-shadow">
-                        <div class="text-4xl mb-3">???</div>
+                        <div class="text-4xl mb-3">🖼️</div>
                         <h4 class="font-bold text-stone-800">Insert Images</h4>
                         <p class="text-sm text-stone-600 mt-2">Upload photos of heart rate monitors, lab printouts, or medication vials.</p>
                     </div>
                     <div class="p-6 bg-stone-50 rounded-xl border border-stone-200 hover:shadow-md transition-shadow">
-                        <div class="text-4xl mb-3">??</div>
+                        <div class="text-4xl mb-3">🎬</div>
                         <h4 class="font-bold text-stone-800">Insert Videos</h4>
                         <p class="text-sm text-stone-600 mt-2">Link YouTube clips of patients exhibiting specific symptoms.</p>
                     </div>
                     <div class="p-6 bg-stone-50 rounded-xl border border-stone-200 hover:shadow-md transition-shadow">
-                        <div class="text-4xl mb-3">??</div>
+                        <div class="text-4xl mb-3">🔀</div>
                         <h4 class="font-bold text-stone-800">Branching Logic</h4>
                         <p class="text-sm text-stone-600 mt-2">Send students to a "Remediation Section" if they struggle, then loop them back.</p>
                     </div>
@@ -163,13 +163,13 @@
                 <div class="bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg">
                     <h3 class="text-lg font-bold text-teal-900 mb-4">Debrief Structure Elements</h3>
                     <ul class="space-y-3 text-teal-800">
-                        <li class="flex items-start"><span class="mr-2">?</span> <strong>Final Section:</strong> Add a section titled "Patient Stabilized!".</li>
-                        <li class="flex items-start"><span class="mr-2">??</span> <strong>Success Image:</strong> Add a celebratory image or badge.</li>
-                        <li class="flex items-start"><span class="mr-2">??</span> <strong>Reflective Questions:</strong> Add paragraph-style questions (not locked) such as: <br>
+                        <li class="flex items-start"><span class="mr-2">✅</span> <strong>Final Section:</strong> Add a section titled "Patient Stabilized!".</li>
+                        <li class="flex items-start"><span class="mr-2">🎉</span> <strong>Success Image:</strong> Add a celebratory image or badge.</li>
+                        <li class="flex items-start"><span class="mr-2">📝</span> <strong>Reflective Questions:</strong> Add paragraph-style questions (not locked) such as: <br>
                             <em>- "What was the primary clinical cue that led you to the solution?"</em><br>
                             <em>- "How did you prioritize the interventions in Stage 2?"</em>
                         </li>
-                        <li class="flex items-start"><span class="mr-2">??</span> <strong>Confirmation:</strong> This submission serves as the student's proof of completion.</li>
+                        <li class="flex items-start"><span class="mr-2">📄</span> <strong>Confirmation:</strong> This submission serves as the student's proof of completion.</li>
                     </ul>
                 </div>
             </article>
@@ -181,21 +181,21 @@
                 </p>
                 <div class="flex flex-col gap-4">
                     <div class="flex items-center p-4 bg-stone-50 rounded border border-stone-200">
-                        <div class="text-3xl mr-4">???</div>
+                        <div class="text-3xl mr-4">👁️</div>
                         <div>
                             <h4 class="font-bold text-stone-800">1. Preview</h4>
                             <p class="text-sm text-stone-600">Click the Eye icon at the top right to play through the room yourself and verify all codes.</p>
                         </div>
                     </div>
                     <div class="flex items-center p-4 bg-stone-50 rounded border border-stone-200">
-                        <div class="text-3xl mr-4">??</div>
+                        <div class="text-3xl mr-4">📧</div>
                         <div>
                             <h4 class="font-bold text-stone-800">2. Collect Identity</h4>
                             <p class="text-sm text-stone-600">Ensure "Collect email addresses" is turned on in Settings to track completions.</p>
                         </div>
                     </div>
                     <div class="flex items-center p-4 bg-stone-50 rounded border border-stone-200">
-                        <div class="text-3xl mr-4">??</div>
+                        <div class="text-3xl mr-4">🔗</div>
                         <div>
                             <h4 class="font-bold text-stone-800">3. Get the Link</h4>
                             <p class="text-sm text-stone-600">Click "Send", navigate to the Link icon, and shorten the URL or generate a QR code for class distribution.</p>
